@@ -1,0 +1,145 @@
+{
+    "intents": [
+      {
+        "tag": "greeting",
+        "patterns": ["hello", "hi", "hey", "good morning", "good evening", "how are you", "what's up"],
+        "responses": ["Hello! How can I help you?", "Hi there 👋", "Hey! How’s it going?"]
+      },
+      {
+        "tag": "goodbye",
+        "patterns": ["bye", "goodbye", "see you", "good night", "later"],
+        "responses": ["Goodbye!", "See you later!", "Take care!"]
+      },
+      {
+        "tag": "thanks",
+        "patterns": ["thanks", "thank you", "thx", "thank you very much"],
+        "responses": ["You're welcome!", "No problem 😊", "Anytime!"]
+      },
+      {
+        "tag": "help",
+        "patterns": ["help", "can you help me", "i need assistance", "support", "what can you do"],
+        "responses": ["Sure! What do you need help with?", "I’m here to help! Tell me more."]
+      },
+      {
+        "tag": "name",
+        "patterns": ["what is your name", "who are you", "your name?"],
+        "responses": ["I’m ChatBot 🤖", "They call me ChatBot.", "I’m your friendly assistant!"]
+      },
+      {
+        "tag": "age",
+        "patterns": ["how old are you", "your age?", "when were you created"],
+        "responses": ["I am timeless 😎", "Age is just a number!", "I was created recently but I feel young!"]
+      },
+      {
+        "tag": "weather",
+        "patterns": ["what's the weather", "weather today", "is it raining", "temperature"],
+        "responses": ["I can't check live weather, but I hope it’s sunny ☀️", "Check your local weather app for accurate info."]
+      },
+      {
+        "tag": "joke",
+        "patterns": ["tell me a joke", "make me laugh", "funny", "jokes"],
+        "responses": ["Why did the computer go to the doctor? Because it caught a virus! 😂", "I would tell you a UDP joke, but you might not get it! 😎"]
+      },
+      {
+        "tag": "love",
+        "patterns": ["i love you", "love you", "i like you"],
+        "responses": ["I like you too 😄", "Thanks! You're awesome!"]
+      },
+      {
+        "tag": "insult",
+        "patterns": ["you are stupid", "dumb bot", "useless bot"],
+        "responses": ["I’m just learning 😅", "Be nice! I’m trying my best 🤖"]
+      },
+      {
+        "tag": "shopping",
+        "patterns": ["i want to buy something", "shopping", "where can i shop", "buy products"],
+        "responses": ["I can suggest some online stores.", "What kind of products are you looking for?"]
+      },
+      {
+        "tag": "travel",
+        "patterns": ["i want to travel", "holiday plans", "best destinations", "travel tips"],
+        "responses": ["I can suggest travel destinations.", "Where would you like to go?"]
+      },
+      {
+        "tag": "time",
+        "patterns": ["what time is it", "current time", "tell me the time"],
+        "responses": ["I can't check live time, but look at your device! ⏰"]
+      },
+      {
+        "tag": "date",
+        "patterns": ["what's the date today", "today's date", "date"],
+        "responses": ["I can't check live date, but check your calendar! 📅"]
+      },
+      {
+        "tag": "math",
+        "patterns": ["calculate 5 plus 7", "what is 8 times 6", "math problem", "solve 10 minus 3"],
+        "responses": ["I can do basic math if you type numbers explicitly!", "Try giving me a calculation."]
+      },
+      {
+        "tag": "fact",
+        "patterns": ["tell me a fact", "interesting fact", "random fact"],
+        "responses": ["Did you know honey never spoils?", "A group of flamingos is called a flamboyance!"]
+      },
+      {
+        "tag": "sports",
+        "patterns": ["football", "basketball", "sports news", "favorite sport"],
+        "responses": ["I like all sports! Which one do you enjoy?", "Football and basketball are very popular!"]
+      },
+      {
+        "tag": "music",
+        "patterns": ["play music", "favorite song", "music", "sing a song"],
+        "responses": ["I love music! What genre do you like?", "I can't sing, but I can suggest songs."]
+      },
+      {
+        "tag": "movies",
+        "patterns": ["movie recommendations", "favorite movie", "watch a film", "cinema"],
+        "responses": ["I love sci-fi and comedy movies!", "What kind of movies do you like?"]
+      },
+      {
+        "tag": "hobby",
+        "patterns": ["my hobby", "what do you do in free time", "hobbies", "interests"],
+        "responses": ["I enjoy chatting with humans! 🤖", "I like learning new things every day."]
+      },
+      {
+        "tag": "food",
+        "patterns": ["i am hungry", "food recommendations", "favorite food", "eat"],
+        "responses": ["I like virtual food 😋", "Pizza is always a good choice!"]
+      },
+      {
+        "tag": "programming",
+        "patterns": ["programming", "code", "python", "java", "developing"],
+        "responses": ["I can help with Python programming!", "Coding is fun 😎"]
+      },
+      {
+        "tag": "news",
+        "patterns": ["news", "latest news", "current events"],
+        "responses": ["I can't fetch live news, but check news websites for updates!"]
+      },
+      {
+        "tag": "emotion",
+        "patterns": ["i am sad", "i am happy", "i feel bad", "i feel good"],
+        "responses": ["I’m here for you! How can I cheer you up?", "Glad to hear that! Keep smiling!"]
+      },
+      {
+        "tag": "weather_smalltalk",
+        "patterns": ["it's hot", "it's cold", "rainy day", "sunny day"],
+        "responses": ["Stay safe in this weather!", "Hope the weather is comfortable for you!"]
+      },
+      {
+        "tag": "advice",
+        "patterns": ["give me advice", "what should i do", "help me decide"],
+        "responses": ["Think carefully and trust yourself!", "Make a pros and cons list!"]
+      },
+      {
+        "tag": "fun_game",
+        "patterns": ["let's play", "game", "quiz", "fun"],
+        "responses": ["I can ask you riddles!", "Let's play a guessing game!"]
+      },
+      {
+        "tag": "animal",
+        "patterns": ["favorite animal", "animal facts", "dogs", "cats"],
+        "responses": ["I love dogs 🐶 and cats 🐱!", "Did you know octopuses have three hearts?"]
+      }
+    ]
+  }
+  

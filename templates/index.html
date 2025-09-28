@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chatbot</title>
+    <style>
+        body { font-family: Arial, sans-serif; display: flex; justify-content: center; padding-top: 50px; }
+        #chatbox { width: 400px; border: 1px solid #ccc; padding: 10px; }
+        .user, .bot { margin: 5px; padding: 8px; border-radius: 5px; }
+        .user { background: #d1ffd1; text-align: right; }
+        .bot { background: #f1f1f1; text-align: left; }
+        #input { width: 80%; padding: 8px; }
+        #send { padding: 8px; }
+    </style>
+</head>
+<body>
+    <div id="chatbox">
+        <div id="messages"></div>
+        <input id="input" type="text" placeholder="Type a message..." />
+        <button id="send">Send</button>
+    </div>
+
+    <script>
+        const input = document.getElementById("input");
+        const sendBtn = document.getElementById("send");
+        const messagesDiv = document.getElementById("messages");
+
+        function addMessage(text, sender) {
+            const msg = document.createElement("div");
+            msg.className = sender;
+            msg.textContent = text;
+            messagesDiv.appendChild(msg);
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+
+        sendBtn.onclick = async () => {
+            const userText = input.value;
+            if (!userText) return;
+
+            addMessage(userText, "user");
+            input.value = "";
+
+            const res = await fetch("/get", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ message: userText })
+            });
+            const data = await res.json();
+            addMessage(data.response, "bot");
+        };
+    </script>
+</body>
+</html>
